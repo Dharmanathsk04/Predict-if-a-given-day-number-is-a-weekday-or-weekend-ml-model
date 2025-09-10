@@ -1,0 +1,1 @@
+# Predict-if-a-given-day-number-is-a-weekday-or-weekend-ml-model
